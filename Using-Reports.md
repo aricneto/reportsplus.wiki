@@ -82,5 +82,5 @@ Hover over each column name to get more detail about each calculation.
 
 ## Filtering data
 
-If you want to, see information only from a specific continent, or only from castles or water cities, use the filters on the top-left of the page:  
+If you want to see information only from a specific continent, or only from castles or water cities, use the filters on the top-left of the page:  
 ![](https://i.imgur.com/wVYi0uW.png)
