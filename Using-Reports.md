@@ -2,7 +2,7 @@
 
 # Installing the extension
 
-To start, install the [TamperMonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en) extension for Chrome (or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/).
+To start, install the [TamperMonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en) extension for Chrome (or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)).
 
 Install the Reports+ extension [here](https://greasyfork.org/en/scripts/405698-aricneto-s-report) by clicking "Install this script", then clicking "Install" on the dialog that pops up
 
