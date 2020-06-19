@@ -26,7 +26,7 @@ This string will be used to enter data into the sheet.
 
 # Using the sheet
 
-Make a copy of the [Reports+](https://docs.google.com/spreadsheets/d/1fE8rhLGQgPrre_rOzgi6eU1sotcDk2ZIHcHTuy5LVtA/edit#gid=1146937485) on Google Drive. Make it editable only by your alliance.
+Make a copy of the [Reports+ sheet](https://docs.google.com/spreadsheets/d/1fE8rhLGQgPrre_rOzgi6eU1sotcDk2ZIHcHTuy5LVtA/edit#gid=1146937485) on Google Drive. Make it editable only by your alliance.
 
 ## Sheets
 There are four tabs below the sheet:
