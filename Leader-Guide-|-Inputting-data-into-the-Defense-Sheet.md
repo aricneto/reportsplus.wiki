@@ -68,4 +68,4 @@ Your Reinforcements data should now be ready.
 
 # Setting up
 
-Now that you've input the data, you may want to set up the sheet so that members can browse through it more easily. Check out this page for details.
+Now that you've input the data, you may want to set up the sheet so that members can browse through it more easily. Check out [this page](https://github.com/aricneto/reportsplus/wiki/Leader-Guide-%7C-Setting-up-the-Defense-Sheet) for details.
